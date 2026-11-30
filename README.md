@@ -6,7 +6,7 @@ Arnaud Diaz (arnaud-diaz-EPF)
 
 JDK 26
 
-## Lancement
-1. Ouvrir le projet dans NetBeans (File > Open Project).
-2. Clic droit sur le projet > Run.
-Classe principale : Mastermind_cancel_meissel_diaz.java
+## Repartition des fichiers
+A: Combinaison,Resultat, Evaluateur
+B: Essai, Partie, Mainconsole
+C: PionGraphique, LigneGraphique, FenetreJeu, MainGraphique
