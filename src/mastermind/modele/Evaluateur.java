@@ -4,6 +4,8 @@
  */
 package mastermind.modele;
 
+import java.util.Arrays;
+
 /**
  *
  * @author claudia
