@@ -14,7 +14,7 @@ import mastermind.modele.Partie;
 
 public class FenetreJeu extends JFrame {
 
-    // --- composants normalement générés par NetBeans (initComponents) ---
+   
     private JPanel zonePlateau;
     private JPanel zoneCouleurs;
     private JPanel zoneBrouillon;
@@ -24,7 +24,7 @@ public class FenetreJeu extends JFrame {
     private JButton btnValider;
     private JButton btnRejouer;
 
-    // --- attributs écrits à la main ---
+   
     private final boolean demonstration;
     private Partie partie;
     private final StringBuilder brouillon = new StringBuilder();
@@ -45,7 +45,7 @@ public class FenetreJeu extends JFrame {
         setLocationRelativeTo(null);
     }
 
-    // Remplace le code généré par le Design de NetBeans.
+    
     private void initComponents() {
         setTitle("Mastermind");
         setDefaultCloseOperation(EXIT_ON_CLOSE);
