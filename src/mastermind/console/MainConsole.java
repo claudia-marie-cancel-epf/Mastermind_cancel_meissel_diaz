@@ -1,13 +1,12 @@
 package mastermind.console;
 
-import mastermind.modele.*;
 import java.util.Random;
 import java.util.Scanner;
 import mastermind.modele.*;
 
 public class MainConsole {
 
-    public static void afficherLigne(int numero, Essai essai) {
+    static void afficherLigne(int numero, Essai essai) {
         StringBuilder sb = new StringBuilder();
         sb.append(String.format("%5d   ", numero));
         if (essai == null) {
@@ -23,7 +22,7 @@ public class MainConsole {
         System.out.println(sb);
     }
 
-    public static void afficherPlateau(Partie partie) {
+    static void afficherPlateau(Partie partie) {
         System.out.println();
         System.out.println("Essai  Proposition  BP   MP");
         for (int i = 0; i < Partie.MAX_ESSAIS; i++) {
